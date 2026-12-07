@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="sr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lash Land | Svilene trepavice &amp; Lash Lift – Grbavica, Novi Sad</title>
+    <meta name="description" content="Lash Land Novi Sad (@_lash.land) – Svilene trepavice 1:1, Mix, YY, Volumen, Braon i L trepavice, kao i Lash Lift laminacija trepavica na Grbavici.">
+
+    <!-- Google Fonts: Cormorant Garamond (Luksuzni Serif) & Plus Jakarta Sans (Čist Moderni Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        cream: '#FAF6F2',
+                        ivory: '#FDFBF9',
+                        blush: '#F4E4DF',
+                        blushDark: '#E6CEC7',
+                        roseGold: '#C59B8E',
+                        roseDeep: '#9E7366',
+                        cocoa: '#3B2F2B',
+                        taupe: '#786862',
+                        sand: '#EFE6DE'
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    },
+                    boxShadow: {
+                        'soft': '0 20px 50px -15px rgba(158, 115, 102, 0.12)',
+                        'card': '0 10px 30px -5px rgba(59, 47, 43, 0.05)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Custom CSS za animacije, stakleni efekat i suptilne detalje -->
+    <style>
+        body {
+            background-color: #FDFBF9;
+            color: #3B2F2B;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
+
+        .glass-nav {
+            background: rgba(253, 251, 249, 0.85);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(230, 206, 199, 0.45);
+        }
+
+        .editorial-border {
+            border: 1px solid rgba(197, 155, 142, 0.3);
+        }
+
+        /* Animacija lebdenja za dekorativne elemente */
+        @keyframes floatSlow {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-8px) rotate(1.5deg); }
+        }
+        .animate-float {
+            animation: floatSlow 6s ease-in-out infinite;
+        }
+
+        /* Scroll Reveal animacija */
+        .reveal {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: all 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FAF6F2;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #DFC5BD;
+            border-radius: 9999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #C59B8E;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-blush selection:text-cocoa">
+
+    <!-- ========================================================= -->
+    <!-- NAVIGACIJA (Sticky Glassmorphism Header)                  -->
+    <!-- ========================================================= -->
+    <header id="navbar" class="fixed top-0 left-0 right-0 z-50 glass-nav transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+            <div class="flex items-center justify-between h-20">
+                <!-- Brand Logo (Inspirisan profilnom slikom @_lash.land) -->
+                <a href="#pocetna" class="flex items-center gap-3 group">
+                    <div class="w-11 h-11 rounded-full bg-sand border border-roseGold/40 flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform">
+                        <!-- Custom SVG Line-Art Logo: Srce sa Saturnovim prstenom i zvezdicama -->
+                        <svg viewBox="0 0 64 64" class="w-8 h-8 text-roseDeep" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                            <!-- Zvezdice -->
+                            <path d="M16 16v4M14 18h4M49 24v4M47 26h4" stroke-width="1.3"/>
+                            <circle cx="22" cy="12" r="0.8" fill="currentColor"/>
+                            <circle cx="46" cy="15" r="0.8" fill="currentColor"/>
+                            <!-- Srce -->
+                            <path d="M32 42s-11-6.8-11-14.5c0-4.1 3.2-7.2 7-7.2 2.3 0 4 1.2 4 1.2s1.7-1.2 4-1.2c3.8 0 7 3.1 7 7.2C43 35.2 32 42 32 42z"/>
+                            <!-- Saturnov prsten oko srca -->
+                            <path d="M14 33c-3.5 2.2-5 4.3-4.3 5.8 1.2 2.5 11.7 0.6 23.4-4.2s20.2-10.8 19-13.3c-0.7-1.4-3.3-1.6-7.3-0.8"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-serif text-xl sm:text-2xl tracking-[0.18em] font-semibold text-cocoa leading-none">LASH LAND</span>
+                        <span class="text-[10px] tracking-[0.25em] uppercase text-taupe mt-1">Novi Sad</span>
+                    </div>
+                </a>
+
+                <!-- Desktop Meni -->
+                <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-taupe">
+                    <a href="#o-nama" class="hover:text-roseDeep transition-colors">O nama</a>
+                    <a href="#usluge" class="hover:text-roseDeep transition-colors">Usluge</a>
+                    <a href="#cenovnik" class="hover:text-roseDeep transition-colors">Cenovnik</a>
+                    <a href="#galerija" class="hover:text-roseDeep transition-colors">Galerija</a>
+                    <a href="#utisci" class="hover:text-roseDeep transition-colors">Vi 💌</a>
+                    <a href="#kontakt" class="hover:text-roseDeep transition-colors">Lokacija</a>
+                </nav>
+
+                <!-- CTA Dugme & Mobile Toggle -->
+                <div class="flex items-center gap-3">
+                    <a href="#zakazivanje" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-cocoa text-ivory text-xs sm:text-sm font-medium tracking-wide hover:bg-roseDeep transition-all shadow-sm hover:shadow-md">
+                        <span>Zakaži termin</span>
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+                    </a>
+                    <button id="mobile-menu-btn" aria-label="Otvori meni" class="md:hidden p-2.5 rounded-full bg-cream text-cocoa border border-blushDark/50">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4 7h16M4 12h16M4 17h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobilni Dropdown Meni -->
+        <div id="mobile-menu" class="hidden md:hidden bg-ivory border-b border-blushDark/50 px-6 py-5 space-y-3 shadow-lg">
+            <a href="#o-nama" class="block py-2 text-base font-medium text-cocoa hover:text-roseDeep">O nama</a>
+            <a href="#usluge" class="block py-2 text-base font-medium text-cocoa hover:text-roseDeep">Usluge i tehnike</a>
+            <a href="#cenovnik" class="block py-2 text-base font-medium text-cocoa hover:text-roseDeep">Cenovnik 🪐</a>
+            <a href="#galerija" class="block py-2 text-base font-medium text-cocoa hover:text-roseDeep">Galerija radova</a>
+            <a href="#utisci" class="block py-2 text-base font-medium text-cocoa hover:text-roseDeep">Utisci klijentkinja (Vi 💌)</a>
+            <a href="#kontakt" class="block py-2 text-base font-medium text-cocoa hover:text-roseDeep">Grbavica, Novi Sad</a>
+            <div class="pt-2">
+                <a href="#zakazivanje" class="block w-full text-center py-3 rounded-full bg-roseDeep text-white font-medium shadow-sm">Zakaži svoj termin</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- ========================================================= -->
+    <!-- HERO SEKCIJA                                              -->
+    <!-- ========================================================= -->
+    <section id="pocetna" class="relative pt-28 pb-16 md:pt-36 md:pb-24 overflow-hidden bg-gradient-to-b from-cream via-ivory to-ivory">
+        <!-- Dekorativni zamućeni krugovi u pozadini -->
+        <div class="absolute top-20 -left-24 w-80 h-80 bg-blush/70 rounded-full blur-3xl pointer-events-none"></div>
+        <div class="absolute bottom-10 -right-24 w-96 h-96 bg-sand/90 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+                
+                <!-- Leva kolona: Tekst i dugmad -->
+                <div class="lg:col-span-6 text-center lg:text-left space-y-6">
+                    <!-- Lokacija Badge -->
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-blush/70 border border-roseGold/30 text-xs font-medium tracking-wider uppercase text-roseDeep">
+                        <span>📍 Grbavica, Novi Sad</span>
+                        <span class="text-roseGold">•</span>
+                        <span>@_lash.land</span>
+                    </div>
+
+                    <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-medium text-cocoa leading-[1.12]">
+                        Nežnost u svakom treptaju, <span class="italic font-normal text-roseDeep">savršenstvo</span> u svakom pogledu.
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-taupe leading-relaxed max-w-xl mx-auto lg:mx-0 font-light">
+                        Dobrodošle u <strong class="font-medium text-cocoa">Lash Land</strong> — vaš intimni kutak za nadogradnju svilenih trepavica i lash lift na Grbavici. Svaki set kreiramo ručno, pažljivo prilagođeno obliku vaših očiju i prirodnoj lepoti.
+                    </p>
+
+                    <!-- Brzi pregled usluga (Tagovi) -->
+                    <div class="flex flex-wrap justify-center lg:justify-start gap-2 pt-1">
+                        <span class="px-3 py-1 rounded-full bg-cream border border-blushDark/60 text-xs text-taupe">🤍 Svilene 1:1</span>
+                        <span class="px-3 py-1 rounded-full bg-cream border border-blushDark/60 text-xs text-taupe">✨ Mix &amp; YY</span>
+                        <span class="px-3 py-1 rounded-full bg-cream border border-blushDark/60 text-xs text-taupe">🫧 Volumen</span>
+                        <span class="px-3 py-1 rounded-full bg-cream border border-blushDark/60 text-xs text-taupe">🤎 Braon &amp; L ugao</span>
+                        <span class="px-3 py-1 rounded-full bg-cream border border-blushDark/60 text-xs text-taupe">☁️ Lash Lift</span>
+                    </div>
+
+                    <!-- CTA Dugmad -->
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-3">
+                        <a href="#zakazivanje" class="w-full sm:w-auto px-8 py-4 rounded-full bg-cocoa text-ivory font-medium text-sm tracking-wide hover:bg-roseDeep transition-all shadow-soft text-center">
+                            Zakaži svoj termin
+                        </a>
+                        <a href="#usluge" class="w-full sm:w-auto px-8 py-4 rounded-full bg-transparent border border-roseGold text-cocoa font-medium text-sm tracking-wide hover:bg-blush/50 transition-all text-center">
+                            Istraži tehnike
+                        </a>
+                    </div>
+
+                    <!-- Mini statistika sa profila -->
+                    <div class="pt-6 border-t border-blushDark/40 grid grid-cols-3 gap-4 max-w-md mx-auto lg:mx-0">
+                        <div>
+                            <p class="font-serif text-2xl font-semibold text-cocoa">100%</p>
+                            <p class="text-xs text-taupe">Personalizovan rad</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-2xl font-semibold text-cocoa">6+ Tehnika</p>
+                            <p class="text-xs text-taupe">Od prirodnog do glama</p>
+                        </div>
+                        <div>
+                            <p class="font-serif text-2xl font-semibold text-cocoa">5.0 ★</p>
+                            <p class="text-xs text-taupe">Zadovoljne klijentkinje</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Desna kolona: Editorial Fotografija sa okvirom i lebdećom karticom -->
+                <div class="lg:col-span-6 relative">
+                    <div class="relative mx-auto max-w-md lg:max-w-lg">
+                        <!-- Dekorativni okvir u pozadini -->
+                        <div class="absolute -inset-3 sm:-inset-4 rounded-t-[180px] rounded-b-[40px] border border-roseGold/40 translate-x-2 translate-y-2 pointer-events-none"></div>
+                        
+                        <!-- Glavna slika -->
+                        <div class="relative rounded-t-[180px] rounded-b-[40px] overflow-hidden shadow-soft bg-sand aspect-[4/5]">
+                            <img 
+                                src="https://images.unsplash.com/photo-1583001931096-959e9a1a6223?auto=format&fit=crop&w=900&q=85" 
+                                alt="Lash Land Novi Sad - Krupni plan očiju i svilenih trepavica" 
+                                class="w-full h-full object-cover object-center hover:scale-105 transition-transform duration-700"
+                                onerror="this.onerror=null;this.src='https://placehold.co/800x1000/F4E4DF/3B2F2B?text=Lash+Land+Novi+Sad';"
+                            >
+                            <div class="absolute inset-0 bg-gradient-to-t from-cocoa/30 via-transparent to-transparent"></div>
+                        </div>
+
+                        <!-- Lebdeća kartica (Instagram Badge) -->
+                        <a href="https://www.instagram.com/_lash.land/" target="_blank" rel="noopener noreferrer" class="animate-float absolute -bottom-5 -left-2 sm:-left-6 bg-ivory/95 backdrop-blur-md p-4 rounded-2xl shadow-soft border border-blushDark/60 flex items-center gap-3.5 hover:border-roseDeep transition-colors">
+                            <div class="w-11 h-11 rounded-full bg-gradient-to-tr from-blush to-sand flex items-center justify-center text-roseDeep border border-roseGold/30">
+                                <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                            </div>
+                            <div>
+                                <p class="text-xs font-semibold text-cocoa">@_lash.land</p>
+                                <p class="text-[11px] text-taupe">Prati nas na Instagramu 🪐</p>
+                            </div>
+                        </a>
+
+                        <!-- Lebdeći bedž gore desno -->
+                        <div class="hidden sm:flex absolute top-8 -right-4 bg-ivory/95 backdrop-blur-md px-4 py-2.5 rounded-full shadow-card border border-blushDark/60 items-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-roseDeep animate-pulse"></span>
+                            <span class="text-xs font-medium text-cocoa">Slobodni termini u toku</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- O NAMA (Filozofija Lash Land studija)                     -->
+    <!-- ========================================================= -->
+    <section id="o-nama" class="py-20 md:py-28 bg-ivory">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center reveal">
+                
+                <!-- Kolaž slika -->
+                <div class="lg:col-span-5 grid grid-cols-2 gap-4">
+                    <div class="space-y-4 pt-8">
+                        <img 
+                            src="https://images.unsplash.com/photo-1588514912908-8f5891714f8d?auto=format&fit=crop&w=600&q=85" 
+                            alt="Precizan rad nadogradnje svilenih trepavica" 
+                            class="rounded-3xl w-full h-64 object-cover object-center shadow-card"
+                            onerror="this.onerror=null;this.src='https://placehold.co/500x650/EFE6DE/3B2F2B?text=Lash+Artistry';"
+                        >
+                        <div class="p-5 rounded-3xl bg-blush/50 border border-roseGold/20 text-center">
+                            <p class="font-serif italic text-xl text-cocoa">„Lepota je u detaljima koji se ne primećuju na silu, već osvajaju na prvi pogled.”</p>
+                        </div>
+                    </div>
+                    <div class="space-y-4">
+                        <div class="p-5 rounded-3xl bg-cream border border-blushDark/50 flex flex-col items-center justify-center text-center h-36">
+                            <span class="text-2xl mb-1">🤍</span>
+                            <p class="font-serif text-lg font-semibold text-cocoa">Grbavica</p>
+                            <p class="text-xs text-taupe">Mirna oaza u srcu Novog Sada</p>
+                        </div>
+                        <img 
+                            src="https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?auto=format&fit=crop&w=600&q=85" 
+                            alt="Krupni kadar oka i savršeno uvijenih trepavica" 
+                            class="rounded-3xl w-full h-72 object-cover object-center shadow-card"
+                            onerror="this.onerror=null;this.src='https://placehold.co/500x700/F4E4DF/3B2F2B?text=Nega+i+Komfor';"
+                        >
+                    </div>
+                </div>
+
+                <!-- Tekst O nama -->
+                <div class="lg:col-span-7 lg:pl-8 space-y-6">
+                    <span class="text-xs font-semibold tracking-[0.25em] uppercase text-roseDeep">Naša priča &amp; pristup</span>
+                    <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-medium text-cocoa leading-tight">
+                        Mesto gde vaše prirodne trepavice dobijaju <span class="italic text-roseDeep">svilenkasti sjaj</span>.
+                    </h2>
+                    <p class="text-taupe leading-relaxed text-base">
+                        U <strong class="text-cocoa font-medium">Lash Land</strong> studiju na Grbavici verujemo da ne postoje dva ista oka — zato ne radimo po šablonu. Pre svakog tretmana radimo detaljnu analizu vašeg oblika očiju, pravca rasta i jačine prirodnih trepavica kako bismo odabrali idealnu zakrivljenost, dužinu i tehniku.
+                    </p>
+                    <p class="text-taupe leading-relaxed text-base">
+                        Bilo da želite suptilni <em>Classic 1:1</em> efekat koji izgleda kao savršena maskara, vazdušaste <em>YY</em> i tople <em>braon</em> nijanse, zavodljivi <em>L ugao</em> ili prirodno uvijanje kroz <em>Lash Lift</em> — vaš mir, higijena i zdravlje prirodnih trepavica su uvek na prvom mestu.
+                    </p>
+
+                    <!-- 3 Stuba kvaliteta -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4">
+                        <div class="p-4 rounded-2xl bg-cream border border-blushDark/40">
+                            <div class="text-roseDeep text-lg mb-1">✦</div>
+                            <h3 class="font-serif text-lg font-semibold text-cocoa">Ultra-lagana svila</h3>
+                            <p class="text-xs text-taupe mt-1">Materijali najvišeg kvaliteta koji ne opterećuju koren dlake.</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-cream border border-blushDark/40">
+                            <div class="text-roseDeep text-lg mb-1">✦</div>
+                            <h3 class="font-serif text-lg font-semibold text-cocoa">Lash Mapping</h3>
+                            <p class="text-xs text-taupe mt-1">Dizajn prilagođen vašem licu (Cat Eye, Doll Eye, Natural).</p>
+                        </div>
+                        <div class="p-4 rounded-2xl bg-cream border border-blushDark/40">
+                            <div class="text-roseDeep text-lg mb-1">✦</div>
+                            <h3 class="font-serif text-lg font-semibold text-cocoa">Potpuni komfor</h3>
+                            <p class="text-xs text-taupe mt-1">Prijatna, ženstvena atmosfera gde možete da se opustite i odspavate.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- USLUGE I TEHNIKE (Sve tehnike sa @_lash.land profila)      -->
+    <!-- ========================================================= -->
+    <section id="usluge" class="py-20 md:py-28 bg-cream/70 border-y border-blushDark/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+            
+            <!-- Zaglavlje sekcije -->
+            <div class="text-center max-w-2xl mx-auto mb-16 reveal">
+                <span class="text-xs font-semibold tracking-[0.25em] uppercase text-roseDeep">Tretmani u ponudi</span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-medium text-cocoa mt-2">
+                    Izaberite stil koji <span class="italic text-roseDeep">priča vašu priču</span>
+                </h2>
+                <p class="text-taupe text-sm sm:text-base mt-3">
+                    Od potpuno prirodnog podizanja trepavica do mekog, zavodljivog volumena — otkrijte sve tehnike dostupne u Lash Land studiju.
+                </p>
+            </div>
+
+            <!-- Grid sa 6 glavnih usluga sa Instagram profila -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- 1. Classic 1:1 -->
+                <div class="reveal group bg-ivory rounded-3xl overflow-hidden border border-blushDark/50 shadow-card hover:shadow-soft transition-all duration-300 flex flex-col">
+                    <div class="relative h-60 overflow-hidden bg-sand">
+                        <img 
+                            src="https://images.unsplash.com/photo-1583001931096-959e9a1a6223?auto=format&fit=crop&w=750&q=85" 
+                            alt="Svilene trepavice 1:1 Classic krupni plan" 
+                            class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                            onerror="this.onerror=null;this.src='https://placehold.co/600x450/F4E4DF/3B2F2B?text=Classic+1:1';"
+                        >
+                        <span class="absolute top-4 left-4 px-3.5 py-1 rounded-full bg-ivory/90 backdrop-blur-sm text-xs font-medium text-cocoa shadow-sm">
+                            Classic 1:1 ☁️
+                        </span>
+                    </div>
+                    <div class="p-7 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <h3 class="font-serif text-2xl font-semibold text-cocoa">Svilene trepavice 1:1</h3>
+                                <span class="text-xs font-medium text-roseDeep bg-blush/60 px-2.5 py-1 rounded-full">Prirodno</span>
+                            </div>
+                            <p class="text-sm text-taupe leading-relaxed">
+                                Tehnika „dlaka na dlaku“ kojom se na svaku vašu prirodnu trepavicu aplicira po jedna ultra-lagana svilena ekstenzija. Idealan izbor za diskretnu eleganciju i uredan izgled bez šminke.
+                            </p>
+                        </div>
+                        <div class="pt-6 mt-6 border-t border-blushDark/40 flex items-center justify-between">
+                            <span class="text-xs text-taupe">⏱ Trajanje: ~90–120 min</span>
+                            <button onclick="selectServiceAndScroll('Svilene trepavice 1:1 (Classic)')" class="text-xs font-semibold uppercase tracking-wider text-roseDeep hover:text-cocoa flex items-center gap-1 transition-colors">
+                                Zakaži <span>→</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. Mix trepavice -->
+                <div class="reveal group bg-ivory rounded-3xl overflow-hidden border border-blushDark/50 shadow-card hover:shadow-soft transition-all duration-300 flex flex-col">
+                    <div class="relative h-60 overflow-hidden bg-sand">
+                        <img 
+                            src="https://images.unsplash.com/photo-1588514912908-8f5891714f8d?auto=format&fit=crop&w=750&q=85" 
+                            alt="Mix svilene trepavice makro prikaz oka" 
+                            class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                            onerror="this.onerror=null;this.src='https://placehold.co/600x450/EFE6DE/3B2F2B?text=Mix+Trepavice';"
+                        >
+                        <span class="absolute top-4 left-4 px-3.5 py-1 rounded-full bg-ivory/90 backdrop-blur-sm text-xs font-medium text-cocoa shadow-sm">
+                            Najtraženije ✨
+                        </span>
+                    </div>
+                    <div class="p-7 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <h3 class="font-serif text-2xl font-semibold text-cocoa">Mix trepavice</h3>
+                                <span class="text-xs font-medium text-roseDeep bg-blush/60 px-2.5 py-1 rounded-full">Balans</span>
+                            </div>
+                            <p class="text-sm text-taupe leading-relaxed">
+                                Savršen spoj 1:1 tehnike i laganih volumen snopića. Daje oku nežnu dubinu, blagu gustinu i teksturu, zadržavajući prozračan i ženstven izgled za svaki dan.
+                            </p>
+                        </div>
+                        <div class="pt-6 mt-6 border-t border-blushDark/40 flex items-center justify-between">
+                            <span class="text-xs text-taupe">⏱ Trajanje: ~120 min</span>
+                            <button onclick="selectServiceAndScroll('Mix trepavice')" class="text-xs font-semibold uppercase tracking-wider text-roseDeep hover:text-cocoa flex items-center gap-1 transition-colors">
+                                Zakaži <span>→</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. YY trepavice -->
+                <div class="reveal group bg-ivory rounded-3xl overflow-hidden border border-blushDark/50 shadow-card hover:shadow-soft transition-all duration-300 flex flex-col">
+                    <div class="relative h-60 overflow-hidden bg-sand">
+                        <img 
+                            src="https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?auto=format&fit=crop&w=750&q=85" 
+                            alt="YY vazdušaste trepavice krupni kadar" 
+                            class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                            onerror="this.onerror=null;this.src='https://placehold.co/600x450/F4E4DF/3B2F2B?text=YY+Trepavice';"
+                        >
+                        <span class="absolute top-4 left-4 px-3.5 py-1 rounded-full bg-ivory/90 backdrop-blur-sm text-xs font-medium text-cocoa shadow-sm">
+                            Soft &amp; Fluffy 🤍
+                        </span>
+                    </div>
+                    <div class="p-7 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <h3 class="font-serif text-2xl font-semibold text-cocoa">YY trepavice</h3>
+                                <span class="text-xs font-medium text-roseDeep bg-blush/60 px-2.5 py-1 rounded-full">Vazdušasto</span>
+                            </div>
+                            <p class="text-sm text-taupe leading-relaxed">
+                                Specijalno ukrštene niti u obliku slova Y koje stvaraju neverovatno mekan, paperjast i ujednačen efekat bez težine. Izuzetno postojane i nežne na dodir.
+                            </p>
+                        </div>
+                        <div class="pt-6 mt-6 border-t border-blushDark/40 flex items-center justify-between">
+                            <span class="text-xs text-taupe">⏱ Trajanje: ~110 min</span>
+                            <button onclick="selectServiceAndScroll('YY trepavice')" class="text-xs font-semibold uppercase tracking-wider text-roseDeep hover:text-cocoa flex items-center gap-1 transition-colors">
+                                Zakaži <span>→</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Volumen / Mini Volume -->
+                <div class="reveal group bg-ivory rounded-3xl overflow-hidden border border-blushDark/50 shadow-card hover:shadow-soft transition-all duration-300 flex flex-col">
+                    <div class="relative h-60 overflow-hidden bg-sand">
+                        <img 
+                            src="https://images.unsplash.com/photo-1596704017254-9b121068fb31?auto=format&fit=crop&w=750&q=85" 
+                            alt="Volumen i Mini Volume trepavice krupni plan oka" 
+                            class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                            onerror="this.onerror=null;this.src='https://placehold.co/600x450/EFE6DE/3B2F2B?text=Volumen';"
+                        >
+                        <span class="absolute top-4 left-4 px-3.5 py-1 rounded-full bg-ivory/90 backdrop-blur-sm text-xs font-medium text-cocoa shadow-sm">
+                            Mini Volume &amp; Volumen 🫧
+                        </span>
+                    </div>
+                    <div class="p-7 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <h3 class="font-serif text-2xl font-semibold text-cocoa">Volumen trepavice</h3>
+                                <span class="text-xs font-medium text-roseDeep bg-blush/60 px-2.5 py-1 rounded-full">Glamur</span>
+                            </div>
+                            <p class="text-sm text-taupe leading-relaxed">
+                                Od nežnog <em>Mini Volume</em> stila do punog ruskog volumena. Ručno pravljeni lepezasti snopići daju baršunastu gustinu i zavodljiv, izražajan pogled u svakoj prilici.
+                            </p>
+                        </div>
+                        <div class="pt-6 mt-6 border-t border-blushDark/40 flex items-center justify-between">
+                            <span class="text-xs text-taupe">⏱ Trajanje: ~120–150 min</span>
+                            <button onclick="selectServiceAndScroll('Volumen / Mini Volume trepavice')" class="text-xs font-semibold uppercase tracking-wider text-roseDeep hover:text-cocoa flex items-center gap-1 transition-colors">
+                                Zakaži <span>→</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. Braon i L trepavice -->
+                <div class="reveal group bg-ivory rounded-3xl overflow-hidden border border-blushDark/50 shadow-card hover:shadow-soft transition-all duration-300 flex flex-col">
+                    <div class="relative h-60 overflow-hidden bg-sand">
+                        <img 
+                            src="https://images.unsplash.com/photo-1509967419530-da38b4704bc6?auto=format&fit=crop&w=750&q=85" 
+                            alt="Braon i L zakrivljenost trepavica fokus na oči" 
+                            class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                            onerror="this.onerror=null;this.src='https://placehold.co/600x450/F4E4DF/3B2F2B?text=Braon+i+L+Ugao';"
+                        >
+                        <span class="absolute top-4 left-4 px-3.5 py-1 rounded-full bg-ivory/90 backdrop-blur-sm text-xs font-medium text-cocoa shadow-sm">
+                            Trendi izbor 🤎
+                        </span>
+                    </div>
+                    <div class="p-7 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <h3 class="font-serif text-2xl font-semibold text-cocoa">Braon i L trepavice</h3>
+                                <span class="text-xs font-medium text-roseDeep bg-blush/60 px-2.5 py-1 rounded-full">Fox Eye</span>
+                            </div>
+                            <p class="text-sm text-taupe leading-relaxed">
+                                Tople čokoladne i mocha nijanse savršene za plavuše, riđokose i sve koje žele mekši kontrast, uz modernu <strong>L zakrivljenost</strong> za izdužen efekat mačkastog pogleda.
+                            </p>
+                        </div>
+                        <div class="pt-6 mt-6 border-t border-blushDark/40 flex items-center justify-between">
+                            <span class="text-xs text-taupe">⏱ Trajanje: ~120 min</span>
+                            <button onclick="selectServiceAndScroll('Braon / L trepavice')" class="text-xs font-semibold uppercase tracking-wider text-roseDeep hover:text-cocoa flex items-center gap-1 transition-colors">
+                                Zakaži <span>→</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. Lash Lift ~ Laminacija trepavica -->
+                <div class="reveal group bg-ivory rounded-3xl overflow-hidden border border-blushDark/50 shadow-card hover:shadow-soft transition-all duration-300 flex flex-col">
+                    <div class="relative h-60 overflow-hidden bg-sand">
+                        <img 
+                            src="https://images.unsplash.com/photo-1589710751893-f9a6770ad71b?auto=format&fit=crop&w=750&q=85" 
+                            alt="Lash Lift laminacija i uvijanje prirodnih trepavica" 
+                            class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                            onerror="this.onerror=null;this.src='https://placehold.co/600x450/EFE6DE/3B2F2B?text=Lash+Lift';"
+                        >
+                        <span class="absolute top-4 left-4 px-3.5 py-1 rounded-full bg-ivory/90 backdrop-blur-sm text-xs font-medium text-cocoa shadow-sm">
+                            Lash Lift ☁️
+                        </span>
+                    </div>
+                    <div class="p-7 flex-1 flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <h3 class="font-serif text-2xl font-semibold text-cocoa">Lash Lift ~ Laminacija</h3>
+                                <span class="text-xs font-medium text-roseDeep bg-blush/60 px-2.5 py-1 rounded-full">6–8 nedelja</span>
+                            </div>
+                            <p class="text-sm text-taupe leading-relaxed">
+                                Tretman podizanja, uvijanja, bojenja i dubinske keratinske ishrane vaših prirodnih trepavica. Oko izgleda otvorenije, a trepavice duže i tamnije bez potrebe za uvijačem.
+                            </p>
+                        </div>
+                        <div class="pt-6 mt-6 border-t border-blushDark/40 flex items-center justify-between">
+                            <span class="text-xs text-taupe">⏱ Trajanje: ~60 min</span>
+                            <button onclick="selectServiceAndScroll('Lash Lift ~ Laminacija trepavica')" class="text-xs font-semibold uppercase tracking-wider text-roseDeep hover:text-cocoa flex items-center gap-1 transition-colors">
+                                Zakaži <span>→</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- CENOVNIK (Inspirisan 'Cenovnik 🪐' highlight-om)          -->
+    <!-- ========================================================= -->
+    <section id="cenovnik" class="py-20 md:py-28 bg-ivory relative overflow-hidden">
+        <!-- Suptilni dekorativni prsten -->
+        <div class="absolute -right-32 top-1/4 w-96 h-96 rounded-full border border-roseGold/20 pointer-events-none"></div>
+
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-10 relative z-10">
+            
+            <div class="text-center mb-12 reveal">
+                <span class="text-xs font-semibold tracking-[0.25em] uppercase text-roseDeep">Transparentno &amp; jasno</span>
+                <h2 class="font-serif text-4xl sm:text-5xl font-medium text-cocoa mt-2">
+                    Cenovnik usluga <span class="text-roseDeep">🪐</span>
+                </h2>
+                <p class="text-taupe text-sm sm:text-base mt-3 max-w-lg mx-auto">
+                    U cenu svakog tretmana uključene su konsultacije, priprema prirodnih trepavica i saveti za kućnu negu.
+                </p>
+            </div>
+
+            <!-- Kartica Cenovnika u editorial stilu sa IG Highlight-a -->
+            <div class="reveal bg-cream/90 rounded-[32px] p-6 sm:p-10 md:p-12 border border-roseGold/35 shadow-soft">
+                
+                <!-- Tabovi za kategorije -->
+                <div class="flex flex-wrap justify-center gap-2 sm:gap-3 mb-10">
+                    <button onclick="switchPriceTab('novi-set')" id="tab-novi-set" class="price-tab active px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-cocoa text-ivory shadow-sm">
+                        Novi set trepavica
+                    </button>
+                    <button onclick="switchPriceTab('korekcija')" id="tab-korekcija" class="price-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-ivory text-taupe border border-blushDark/60 hover:text-cocoa">
+                        Korekcije (do 3–4 nedelje)
+                    </button>
+                    <button onclick="switchPriceTab('lash-lift')" id="tab-lash-lift" class="price-tab px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all bg-ivory text-taupe border border-blushDark/60 hover:text-cocoa">
+                        Lash Lift &amp; Dodatno
+                    </button>
+                </div>
+
+                <!-- Lista 1: Novi set -->
+                <div id="content-novi-set" class="price-content space-y-5">
+                    <div class="flex items-baseline justify-between gap-4 pb-4 border-b border-blushDark/50">
+                        <div>
+                            <h4 class="font-serif text-xl sm:text-2xl font-semibold text-cocoa">Svilene trepavice 1:1 (Classic)</h4>
+                            <p class="text-xs sm:text-sm text-taupe">Prirodna dužina i uvijenost, aplikacija 1 na 1</p>
+                        </div>
+                        <div class="text-right shrink-0">
+                            <span class="font-serif text-xl sm:text-2xl font-semibold text-roseDeep">3.000 RSD</span>
+                        </div>
+                    </div>
+
+                    <div class="flex items-baseline justify-between gap-4 pb-4 border-b border-blushDark/50">
+                        <div>
+                            <h4 class="font-serif text-xl sm:text-2xl font-semibold text-cocoa">Mix trepavice</h4>
+                            <p class="text-xs sm:text-sm text-taupe">Kombinacija 1:1 i laganih snopića za blagu punoću</p>
+                        </div>
+                        <div class="text-right shrink-0">
+                            <span class="font-serif text-xl sm:text-2xl font-semibold text-roseDeep">3.300 RSD</span>
+                        </div>
+                    </div>
+
+                    <div class="flex items-baseline justify-between gap-4 pb-4 border-b border-blushDark/50">
+                        <div>
+                            <h4 class="font-serif text-xl sm:text-2xl font-semibold text-cocoa">YY trepavice</h4>
+                            <p class="text-xs sm:text-sm text-taupe">Vazdušast, mekan i paperjast efekat</p>
+                        </div>
+                        <div class="text-right shrink-0">
+                            <span class="font-serif text-xl sm:text-2xl font-semibold text-roseDeep">3.500 RSD</span>
+                        </div>
+                    </div>
+
+                    <div class="flex items-baseline justify-between gap-4 pb-4 border-b border-blushDark/50">
+                        <div>
+                            <h4 class="font-serif text-xl sm:text-2xl font-semibold text-cocoa">Mini Volume / Volumen trepavice</h4>
+                            <p class="text-xs sm:text-sm text-taupe">Bogatija gustina i baršunasti završetak</p>
+                        </div>
+                        <div class="text-right shrink-0">
+                            <span class="font-serif text-xl sm:text-2xl font-semibold text-roseDeep">3.800 RSD</span>
+                        </div>
+                    </div>
+
+                    <div class="flex items-baseline justify-between gap-4">
+                        <div>
+                            <h4 class="font-serif text-xl sm:text-2xl font-semibold text-cocoa">Braon / L zakrivljenost (doplata ili set)</h4>
+                            <p class="text-xs sm:text-sm text-taupe">Topli čokoladni tonovi ili Fox Eye L efekat</p>
+                        </div>
+                        <div class="text-right shrink-0">
+                            <span class="font-serif text-xl sm:text-2xl font-semibold text-roseDeep">3.500 – 4.000 RSD</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lista 2: Korekcija -->
+                <div id="content-korekcija" class="price-content hidden space-y-5">
+                    <div class="flex items-baseline justify-between gap-4 pb-4 border-b border-blushDark/50">
+                        <div>
+                            <h4 class="font-serif text-xl sm:text-2xl font-semibold text-cocoa">Korekcija Classic 1:1</h4>
+                            <p class="text-xs sm:text-sm text-taupe">Preporučuje se na 3 do 4 nedelje (min. 40% preostalih trepavica)</p>
+                        </div>
+                        <div class="text-right shrink-0">
+                            <span class="font-serif text-xl sm:text-2xl font-semibold text-roseDeep">2.200 RSD</span>
+                        </div>
+                    </div>
+
+                    <div class="flex items-baseline justify-between gap-4 pb-4 border-b border-blushDark/50">
+                        <div>
+                            <h4 class="font-serif text-xl sm:text-2xl font-semibold text-cocoa">Korekcija Mix / YY trepavice</h4>
+                            <p class="text-xs sm:text-sm text-taupe">Osvežavanje seta, skidanje izraslih i popunjavanje</p>
+                        </div>
+                        <div class="text-right shrink-0">
+                            <span class="font-serif text-xl sm:text-2xl font-semibold text-roseDeep">2.500 RSD</span>
+                        </div>
+                    </div>
+
+                    <div class="flex items-baseline justify-between gap-4">
+                        <div>
+                            <h4 class="font-serif text-xl sm:text-2xl font-semibold text-cocoa">Korekcija Volumen / Mini Volume</h4>
+                            <p class="text-xs sm:text-sm text-taupe">Održavanje pune gustine i oblika</p>
+                        </div>
+                        <div class="text-right shrink-0">
+                            <span class="font-serif text-xl sm:text-2xl font-semibold text-roseDeep">2.800 RSD</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Lista 3: Lash Lift & Dodatno -->
+                <div id="content-lash-lift" class="price-content hidden space-y-5">
+                    <div class="flex items-baseline justify-between gap-4 pb-4 border-b border-blushDark/50">
+                        <div>
+                            <h4 class="font-serif text-xl sm:text-2xl font-semibold text-cocoa">Lash Lift ~ Laminacija trepavica</h4>
+                            <p class="text-xs sm:text-sm text-taupe">Uvijanje, farbanje i keratinski tretman prirodnih trepavica</p>
+                        </div>
+                        <div class="text-right shrink-0">
+                            <span class="font-serif text-xl sm:text-2xl font-semibold text-roseDeep">2.500 RSD</span>
+                        </div>
+                    </div>
+
+                    <div class="flex items-baseline justify-between gap-4 pb-4 border-b border-blushDark/50">
+                        <div>
+                            <h4 class="font-serif text-xl sm:text-2xl font-semibold text-cocoa">Skidanje svilenih trepavica (removerom)</h4>
+                            <p class="text-xs sm:text-sm text-taupe">Nežno i bezbedno uklanjanje bez oštećenja prirodne dlake</p>
+                        </div>
+                        <div class="text-right shrink-0">
+                            <span class="font-serif text-xl sm:text-2xl font-semibold text-roseDeep">800 RSD</span>
+                        </div>
+                    </div>
+
+                    <div class="flex items-baseline justify-between gap-4">
+                        <div>
+                            <h4 class="font-serif text-xl sm:text-2xl font-semibold text-cocoa">Farbanje trepavica</h4>
+                            <p class="text-xs sm:text-sm text-taupe">Intenzivna crna ili braon nijansa</p>
+                        </div>
+                        <div class="text-right shrink-0">
+                            <span class="font-serif text-xl sm:text-2xl font-semibold text-roseDeep">800 RSD</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Napomena ispod cenovnika -->
+                <div class="mt-8 pt-6 border-t border-roseGold/25 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-taupe">
+                    <p>* Za aktuelne akcije i detalje pogledajte i highlight <a href="https://www.instagram.com/_lash.land/" target="_blank" rel="noopener noreferrer" class="underline text-roseDeep font-medium">Cenovnik 🪐 na @_lash.land</a>.</p>
+                    <a href="#zakazivanje" class="px-5 py-2.5 rounded-full bg-roseDeep text-white font-medium hover:bg-cocoa transition-colors shrink-0">
+                        Rezerviši termin
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- GALERIJA RADOVA (Sa filterima i Lightbox pregledom)       -->
+    <!-- ========================================================= -->
+    <section id="galerija" class="py-20 md:py-28 bg-cream/60 border-t border-blushDark/40">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+            
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6 reveal">
+                <div>
+                    <span class="text-xs font-semibold tracking-[0.25em] uppercase text-roseDeep">Portfolio</span>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-medium text-cocoa mt-2">
+                        Pogledi koji <span class="italic text-roseDeep">ostavljaju bez daha</span>
+                    </h2>
+                </div>
+
+                <!-- Filter dugmad -->
+                <div class="flex flex-wrap gap-2">
+                    <button onclick="filterGallery('all', this)" class="gal-filter active px-4 py-2 rounded-full text-xs font-medium bg-cocoa text-ivory transition-all">Svi radovi</button>
+                    <button onclick="filterGallery('classic', this)" class="gal-filter px-4 py-2 rounded-full text-xs font-medium bg-ivory text-taupe border border-blushDark/60 hover:text-cocoa transition-all">Classic 1:1</button>
+                    <button onclick="filterGallery('volumen', this)" class="gal-filter px-4 py-2 rounded-full text-xs font-medium bg-ivory text-taupe border border-blushDark/60 hover:text-cocoa transition-all">Mix &amp; Volumen</button>
+                    <button onclick="filterGallery('lashlift', this)" class="gal-filter px-4 py-2 rounded-full text-xs font-medium bg-ivory text-taupe border border-blushDark/60 hover:text-cocoa transition-all">Lash Lift</button>
+                </div>
+            </div>
+
+            <!-- Galerija Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 sm:gap-6 reveal" id="gallery-grid">
+                
+                <!-- Slika 1 -->
+                <div data-category="classic" onclick="openLightbox(this)" class="gallery-item group relative rounded-3xl overflow-hidden aspect-[4/5] bg-sand cursor-pointer shadow-card">
+                    <img 
+                        src="https://images.unsplash.com/photo-1583001931096-959e9a1a6223?auto=format&fit=crop&w=750&q=85" 
+                        alt="Classic 1:1 prirodni efekat trepavica" 
+                        class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                        onerror="this.onerror=null;this.src='https://placehold.co/600x750/F4E4DF/3B2F2B?text=Classic+1:1';"
+                    >
+                    <div class="absolute inset-0 bg-gradient-to-t from-cocoa/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-5">
+                        <div>
+                            <span class="text-[11px] uppercase tracking-wider text-blush">Classic 1:1</span>
+                            <p class="font-serif text-lg text-white">Prirodna definicija oka</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slika 2 -->
+                <div data-category="volumen" onclick="openLightbox(this)" class="gallery-item group relative rounded-3xl overflow-hidden aspect-[4/5] bg-sand cursor-pointer shadow-card">
+                    <img 
+                        src="https://images.unsplash.com/photo-1596704017254-9b121068fb31?auto=format&fit=crop&w=750&q=85" 
+                        alt="Mini Volume i Mix set trepavica" 
+                        class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                        onerror="this.onerror=null;this.src='https://placehold.co/600x750/EFE6DE/3B2F2B?text=Mini+Volume';"
+                    >
+                    <div class="absolute inset-0 bg-gradient-to-t from-cocoa/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-5">
+                        <div>
+                            <span class="text-[11px] uppercase tracking-wider text-blush">Mini Volume</span>
+                            <p class="font-serif text-lg text-white">Mekani baršunasti volumen</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slika 3 -->
+                <div data-category="lashlift" onclick="openLightbox(this)" class="gallery-item group relative rounded-3xl overflow-hidden aspect-[4/5] bg-sand cursor-pointer shadow-card">
+                    <img 
+                        src="https://images.unsplash.com/photo-1589710751893-f9a6770ad71b?auto=format&fit=crop&w=750&q=85" 
+                        alt="Lash Lift laminacija trepavica krupni plan" 
+                        class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                        onerror="this.onerror=null;this.src='https://placehold.co/600x750/F4E4DF/3B2F2B?text=Lash+Lift';"
+                    >
+                    <div class="absolute inset-0 bg-gradient-to-t from-cocoa/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-5">
+                        <div>
+                            <span class="text-[11px] uppercase tracking-wider text-blush">Lash Lift ~ Laminacija</span>
+                            <p class="font-serif text-lg text-white">Uvijene prirodne trepavice</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slika 4 -->
+                <div data-category="volumen" onclick="openLightbox(this)" class="gallery-item group relative rounded-3xl overflow-hidden aspect-[4/5] bg-sand cursor-pointer shadow-card">
+                    <img 
+                        src="https://images.unsplash.com/photo-1588514912908-8f5891714f8d?auto=format&fit=crop&w=750&q=85" 
+                        alt="YY vazdušaste trepavice makro fokus" 
+                        class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                        onerror="this.onerror=null;this.src='https://placehold.co/600x750/EFE6DE/3B2F2B?text=YY+Trepavice';"
+                    >
+                    <div class="absolute inset-0 bg-gradient-to-t from-cocoa/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-5">
+                        <div>
+                            <span class="text-[11px] uppercase tracking-wider text-blush">YY &amp; Mix</span>
+                            <p class="font-serif text-lg text-white">Paperjasti završetak</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slika 5 -->
+                <div data-category="classic" onclick="openLightbox(this)" class="gallery-item group relative rounded-3xl overflow-hidden aspect-[4/5] bg-sand cursor-pointer shadow-card">
+                    <img 
+                        src="https://images.unsplash.com/photo-1509967419530-da38b4704bc6?auto=format&fit=crop&w=750&q=85" 
+                        alt="Braon i L zakrivljenost trepavica" 
+                        class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                        onerror="this.onerror=null;this.src='https://placehold.co/600x750/F4E4DF/3B2F2B?text=Braon+L+Ugao';"
+                    >
+                    <div class="absolute inset-0 bg-gradient-to-t from-cocoa/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-5">
+                        <div>
+                            <span class="text-[11px] uppercase tracking-wider text-blush">Braon &amp; L ugao</span>
+                            <p class="font-serif text-lg text-white">Nežni Fox Eye efekat</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slika 6 -->
+                <div data-category="lashlift" onclick="openLightbox(this)" class="gallery-item group relative rounded-3xl overflow-hidden aspect-[4/5] bg-sand cursor-pointer shadow-card">
+                    <img 
+                        src="https://images.unsplash.com/photo-1519415510236-718bdfcd89c8?auto=format&fit=crop&w=750&q=85" 
+                        alt="Keratinska nega i uvijanje trepavica" 
+                        class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500"
+                        onerror="this.onerror=null;this.src='https://placehold.co/600x750/EFE6DE/3B2F2B?text=Nega+Trepavica';"
+                    >
+                    <div class="absolute inset-0 bg-gradient-to-t from-cocoa/70 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-5">
+                        <div>
+                            <span class="text-[11px] uppercase tracking-wider text-blush">Lash Land Novi Sad</span>
+                            <p class="font-serif text-lg text-white">Savršena simetrija i sjaj</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Link ka Instagram feed-u za još radova -->
+            <div class="text-center mt-12">
+                <a href="https://www.instagram.com/_lash.land/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2.5 px-7 py-3.5 rounded-full bg-ivory border border-roseGold/50 text-cocoa text-sm font-medium hover:bg-blush/50 transition-all shadow-sm">
+                    <span>Pogledaj sve objave i Reels snimke na @_lash.land</span>
+                    <svg class="w-4 h-4 text-roseDeep" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- UTISCI KLIJENTKINJA ('Vi 💌' sekcija sa profila)          -->
+    <!-- ========================================================= -->
+    <section id="utisci" class="py-20 md:py-28 bg-ivory">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+            
+            <div class="text-center max-w-2xl mx-auto mb-14 reveal">
+                <span class="inline-block px-4 py-1 rounded-full bg-blush/70 text-roseDeep text-xs font-semibold tracking-widest uppercase mb-3">
+                    Vi 💌
+                </span>
+                <h2 class="font-serif text-3xl sm:text-5xl font-medium text-cocoa">
+                    Vaše poruke i <span class="italic text-roseDeep">osmesi</span> su naša inspiracija
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal">
+                <!-- Utisak 1 -->
+                <div class="p-8 rounded-3xl bg-cream border border-blushDark/50 shadow-card flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-roseDeep text-sm mb-4">★★★★★</div>
+                        <p class="font-serif italic text-xl text-cocoa leading-relaxed">
+                            „Najlepše i najprirodnije trepavice koje sam ikada radila u Novom Sadu! Radila sam Mix tehniku i bukvalno ih ne osećam na kapcima, a traju preko 4 nedelje.“
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-blushDark/40 flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-full bg-blush flex items-center justify-center font-serif font-semibold text-roseDeep">M</div>
+                        <div>
+                            <p class="text-sm font-semibold text-cocoa">Milica K.</p>
+                            <p class="text-xs text-taupe">Mix trepavice • Novi Sad</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Utisak 2 -->
+                <div class="p-8 rounded-3xl bg-blush/35 border border-roseGold/30 shadow-card flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-roseDeep text-sm mb-4">★★★★★</div>
+                        <p class="font-serif italic text-xl text-cocoa leading-relaxed">
+                            „Braon trepavice sa L uglom su pun pogodak! Pošto imam svetliju kosu i oči, crne su mi uvek bile prejake, a ovo izgleda kao čista magija.“
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-roseGold/20 flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-full bg-ivory flex items-center justify-center font-serif font-semibold text-roseDeep">T</div>
+                        <div>
+                            <p class="text-sm font-semibold text-cocoa">Teodora S.</p>
+                            <p class="text-xs text-taupe">Braon &amp; L trepavice • Grbavica</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Utisak 3 -->
+                <div class="p-8 rounded-3xl bg-cream border border-blushDark/50 shadow-card flex flex-col justify-between">
+                    <div>
+                        <div class="flex text-roseDeep text-sm mb-4">★★★★★</div>
+                        <p class="font-serif italic text-xl text-cocoa leading-relaxed">
+                            „Oduševljena sam Lash Lift-om! Salon na Grbavici je predivan, čist i opuštajući. Svako jutro se budim spremna bez trunke maskare.“
+                        </p>
+                    </div>
+                    <div class="mt-6 pt-4 border-t border-blushDark/40 flex items-center gap-3">
+                        <div class="w-9 h-9 rounded-full bg-blush flex items-center justify-center font-serif font-semibold text-roseDeep">A</div>
+                        <div>
+                            <p class="text-sm font-semibold text-cocoa">Anđela M.</p>
+                            <p class="text-xs text-taupe">Lash Lift ~ Laminacija</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- ZAKAZIVANJE TERMINA (Interaktivna forma + IG DM opcija)   -->
+    <!-- ========================================================= -->
+    <section id="zakazivanje" class="py-20 md:py-28 bg-gradient-to-b from-cream to-blush/40 border-t border-blushDark/40">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-10">
+            
+            <div class="bg-ivory rounded-[36px] p-6 sm:p-10 md:p-14 border border-roseGold/40 shadow-soft reveal">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+                    
+                    <!-- Leva strana: Informacije za zakazivanje -->
+                    <div class="lg:col-span-5 space-y-5 flex flex-col justify-between">
+                        <div>
+                            <span class="text-xs font-semibold tracking-[0.25em] uppercase text-roseDeep">Rezervacija</span>
+                            <h2 class="font-serif text-3xl sm:text-4xl font-medium text-cocoa mt-2">
+                                Zakažite svoj <span class="italic text-roseDeep">trenutak lepote</span>
+                            </h2>
+                            <p class="text-sm text-taupe mt-3 leading-relaxed">
+                                Izaberite željeni tretman i okvirni termin. Nakon slanja upita, potvrdićemo vam tačno vreme u najkraćem roku.
+                            </p>
+
+                            <div class="mt-6 space-y-3 text-sm text-cocoa">
+                                <div class="flex items-center gap-3 p-3 rounded-2xl bg-cream">
+                                    <span>📍</span>
+                                    <div>
+                                        <p class="font-medium">Grbavica, Novi Sad</p>
+                                        <p class="text-xs text-taupe">Tačnu adresu dobijate pri potvrdi termina</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-3 p-3 rounded-2xl bg-cream">
+                                    <span>💌</span>
+                                    <div>
+                                        <p class="font-medium">Direktan Instagram DM</p>
+                                        <p class="text-xs text-taupe">@_lash.land</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="p-4 rounded-2xl bg-blush/40 border border-roseGold/25 text-xs text-taupe">
+                            <strong class="text-cocoa">Savet pre dolaska:</strong> Molimo vas da na tretman dođete bez šminke na očima kako bi vezivanje lepka bilo maksimalno postojano. 🤍
+                        </div>
+                    </div>
+
+                    <!-- Desna strana: Forma -->
+                    <div class="lg:col-span-7">
+                        <form id="booking-form" class="space-y-4">
+                            <div>
+                                <label for="service-select" class="block text-xs font-semibold uppercase tracking-wider text-taupe mb-1.5">Izaberite uslugu *</label>
+                                <select id="service-select" required class="w-full px-4 py-3.5 rounded-2xl bg-cream border border-blushDark/70 text-cocoa text-sm focus:outline-none focus:border-roseDeep transition-colors">
+                                    <option value="Svilene trepavice 1:1 (Classic)">Svilene trepavice 1:1 (Classic)</option>
+                                    <option value="Mix trepavice">Mix trepavice</option>
+                                    <option value="YY trepavice">YY trepavice</option>
+                                    <option value="Volumen / Mini Volume trepavice">Volumen / Mini Volume trepavice</option>
+                                    <option value="Braon / L trepavice">Braon / L trepavice</option>
+                                    <option value="Lash Lift ~ Laminacija trepavica">Lash Lift ~ Laminacija trepavica</option>
+                                    <option value="Korekcija trepavica">Korekcija trepavica</option>
+                                </select>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="client-name" class="block text-xs font-semibold uppercase tracking-wider text-taupe mb-1.5">Vaše ime i prezime *</label>
+                                    <input type="text" id="client-name" required placeholder="npr. Jovana Petrović" class="w-full px-4 py-3.5 rounded-2xl bg-cream border border-blushDark/70 text-cocoa text-sm focus:outline-none focus:border-roseDeep transition-colors">
+                                </div>
+                                <div>
+                                    <label for="client-contact" class="block text-xs font-semibold uppercase tracking-wider text-taupe mb-1.5">Instagram ili Telefon *</label>
+                                    <input type="text" id="client-contact" required placeholder="@vas_profil ili 06x/..." class="w-full px-4 py-3.5 rounded-2xl bg-cream border border-blushDark/70 text-cocoa text-sm focus:outline-none focus:border-roseDeep transition-colors">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label for="booking-date" class="block text-xs font-semibold uppercase tracking-wider text-taupe mb-1.5">Željeni datum *</label>
+                                    <input type="date" id="booking-date" required class="w-full px-4 py-3.5 rounded-2xl bg-cream border border-blushDark/70 text-cocoa text-sm focus:outline-none focus:border-roseDeep transition-colors">
+                                </div>
+                                <div>
+                                    <label for="booking-time" class="block text-xs font-semibold uppercase tracking-wider text-taupe mb-1.5">Preferirani deo dana</label>
+                                    <select id="booking-time" class="w-full px-4 py-3.5 rounded-2xl bg-cream border border-blushDark/70 text-cocoa text-sm focus:outline-none focus:border-roseDeep transition-colors">
+                                        <option value="Prepodne (09:00 – 13:00)">Prepodne (09:00 – 13:00)</option>
+                                        <option value="Popodne (13:00 – 17:00)">Popodne (13:00 – 17:00)</option>
+                                        <option value="Predveče (17:00 – 20:00)">Predveče (17:00 – 20:00)</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div>
+                                <label for="booking-note" class="block text-xs font-semibold uppercase tracking-wider text-taupe mb-1.5">Dodatna napomena (opciono)</label>
+                                <textarea id="booking-note" rows="2" placeholder="npr. Želim braon boju, ili radim prvi put..." class="w-full px-4 py-3 rounded-2xl bg-cream border border-blushDark/70 text-cocoa text-sm focus:outline-none focus:border-roseDeep transition-colors"></textarea>
+                            </div>
+
+                            <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                                <button type="submit" class="flex-1 py-4 px-6 rounded-full bg-cocoa text-ivory font-medium text-sm tracking-wide hover:bg-roseDeep transition-all shadow-soft">
+                                    Pošalji zahtev za termin
+                                </button>
+                                <button type="button" onclick="copyAndOpenIG()" class="py-4 px-6 rounded-full bg-blush/80 text-cocoa border border-roseGold/40 font-medium text-sm hover:bg-blush transition-all flex items-center justify-center gap-2">
+                                    <span>Kopiraj &amp; Otvori IG</span>
+                                    <span>💌</span>
+                                </button>
+                            </div>
+                        </form>
+
+                        <!-- Poruka potvrde (skrivena dok se ne pošalje forma) -->
+                        <div id="booking-confirmation" class="hidden mt-6 p-6 rounded-3xl bg-blush/50 border border-roseDeep/40 text-center space-y-3">
+                            <div class="w-12 h-12 rounded-full bg-ivory text-roseDeep mx-auto flex items-center justify-center text-xl shadow-sm">🤍</div>
+                            <h3 class="font-serif text-2xl font-semibold text-cocoa">Vaš upit je spreman!</h3>
+                            <p id="confirmation-summary" class="text-sm text-taupe"></p>
+                            <div class="pt-2 flex flex-wrap justify-center gap-3">
+                                <a href="https://www.instagram.com/_lash.land/" target="_blank" rel="noopener noreferrer" class="px-6 py-2.5 rounded-full bg-roseDeep text-white text-xs font-medium shadow-sm hover:bg-cocoa transition-colors">
+                                    Otvori @_lash.land na Instagramu
+                                </a>
+                                <button type="button" onclick="resetBookingForm()" class="px-5 py-2.5 rounded-full bg-ivory text-cocoa text-xs font-medium border border-blushDark">
+                                    Novi upit
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ========================================================= -->
+    <!-- LOKACIJA & FOOTER                                         -->
+    <!-- ========================================================= -->
+    <footer id="kontakt" class="bg-cocoa text-ivory/90 pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-10">
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-ivory/15">
+                
+                <!-- Kolona 1: Brend -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-ivory/10 border border-roseGold/40 flex items-center justify-center text-blush">
+                            <svg viewBox="0 0 64 64" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M32 42s-11-6.8-11-14.5c0-4.1 3.2-7.2 7-7.2 2.3 0 4 1.2 4 1.2s1.7-1.2 4-1.2c3.8 0 7 3.1 7 7.2C43 35.2 32 42 32 42z"/>
+                                <path d="M14 33c-3.5 2.2-5 4.3-4.3 5.8 1.2 2.5 11.7 0.6 23.4-4.2s20.2-10.8 19-13.3c-0.7-1.4-3.3-1.6-7.3-0.8"/>
+                            </svg>
+                        </div>
+                        <span class="font-serif text-2xl tracking-[0.18em] text-ivory">LASH LAND</span>
+                    </div>
+                    <p class="text-sm text-ivory/70 leading-relaxed">
+                        Beauty, cosmetic &amp; personal care studio. Specijalizovani za svilene trepavice i lash lift u Novom Sadu.
+                    </p>
+                    <a href="https://www.instagram.com/_lash.land/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm text-blush hover:text-white transition-colors">
+                        <span>Instagram: @_lash.land</span>
+                        <span>↗</span>
+                    </a>
+                </div>
+
+                <!-- Kolona 2: Brzi linkovi -->
+                <div>
+                    <h4 class="font-serif text-xl text-ivory mb-4">Navigacija</h4>
+                    <ul class="space-y-2.5 text-sm text-ivory/70">
+                        <li><a href="#o-nama" class="hover:text-blush transition-colors">O studiju Lash Land</a></li>
+                        <li><a href="#usluge" class="hover:text-blush transition-colors">Tehnike trepavica</a></li>
+                        <li><a href="#cenovnik" class="hover:text-blush transition-colors">Cenovnik usluga</a></li>
+                        <li><a href="#galerija" class="hover:text-blush transition-colors">Galerija radova</a></li>
+                        <li><a href="#zakazivanje" class="hover:text-blush transition-colors">Zakazivanje termina</a></li>
+                    </ul>
+                </div>
+
+                <!-- Kolona 3: Radno vreme -->
+                <div>
+                    <h4 class="font-serif text-xl text-ivory mb-4">Radno vreme</h4>
+                    <ul class="space-y-2.5 text-sm text-ivory/70">
+                        <li class="flex justify-between"><span>Ponedeljak – Petak:</span> <span class="text-ivory">09:00 – 20:00</span></li>
+                        <li class="flex justify-between"><span>Subota:</span> <span class="text-ivory">09:00 – 16:00</span></li>
+                        <li class="flex justify-between"><span>Nedelja:</span> <span class="text-blush">Po dogovoru</span></li>
+                    </ul>
+                </div>
+
+                <!-- Kolona 4: Lokacija Grbavica -->
+                <div>
+                    <h4 class="font-serif text-xl text-ivory mb-4">Lokacija</h4>
+                    <div class="p-4 rounded-2xl bg-ivory/5 border border-ivory/10 space-y-2">
+                        <p class="text-sm font-medium text-blush">📍 Grbavica, Novi Sad</p>
+                        <p class="text-xs text-ivory/70 leading-relaxed">
+                            Srbija • 21000 Novi Sad<br>
+                            Zakazivanje termina putem online forme ili Instagram DM-a.
+                        </p>
+                        <a href="https://maps.google.com/?q=Grbavica,Novi+Sad" target="_blank" rel="noopener noreferrer" class="inline-block pt-1 text-xs underline text-blush hover:text-white">
+                            Prikaži Grbavicu na mapi →
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-ivory/50">
+                <p>© <span id="year"></span> Lash Land Novi Sad (@_lash.land). Sva prava zadržana.</p>
+                <p>Kreirano sa ljubavlju za savršen pogled 🤍</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- ========================================================= -->
+    <!-- LIGHTBOX MODAL ZA GALERIJU                                -->
+    <!-- ========================================================= -->
+    <div id="lightbox-modal" onclick="closeLightbox()" class="fixed inset-0 z-50 hidden bg-cocoa/90 backdrop-blur-md flex items-center justify-center p-4">
+        <div class="relative max-w-2xl w-full bg-ivory rounded-3xl overflow-hidden shadow-2xl" onclick="event.stopPropagation()">
+            <button onclick="closeLightbox()" aria-label="Zatvori" class="absolute top-4 right-4 z-10 w-10 h-10 rounded-full bg-ivory/90 text-cocoa flex items-center justify-center shadow-md hover:bg-blush transition-colors">
+                ✕
+            </button>
+            <img id="lightbox-img" src="" alt="Uvećan prikaz" class="w-full max-h-[75vh] object-cover">
+            <div class="p-5 flex items-center justify-between bg-ivory">
+                <div>
+                    <span id="lightbox-tag" class="text-xs uppercase tracking-widest text-roseDeep font-semibold"></span>
+                    <h4 id="lightbox-title" class="font-serif text-xl text-cocoa"></h4>
+                </div>
+                <a href="#zakazivanje" onclick="closeLightbox()" class="px-5 py-2 rounded-full bg-cocoa text-ivory text-xs font-medium hover:bg-roseDeep transition-colors">
+                    Zakaži ovakav set
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- ========================================================= -->
+    <!-- TOAST OBAVEŠTENJE (Umesto alert())                        -->
+    <!-- ========================================================= -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 hidden max-w-sm bg-cocoa text-ivory px-5 py-3.5 rounded-2xl shadow-xl border border-roseGold/30 text-sm flex items-center gap-3">
+        <span>💌</span>
+        <span id="toast-message">Poruka je kopirana!</span>
+    </div>
+
+    <!-- ========================================================= -->
+    <!-- JAVASCRIPT LOGIKA                                         -->
+    <!-- ========================================================= -->
+    <script>
+        // Postavljanje trenutne godine u footeru i minimalnog datuma za zakazivanje
+        document.getElementById('year').textContent = new Date().getFullYear();
+        const dateInput = document.getElementById('booking-date');
+        if (dateInput) {
+            const today = new Date().toISOString().split('T')[0];
+            dateInput.setAttribute('min', today);
+            dateInput.value = today;
+        }
+
+        // Mobilni meni toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Zatvaranje mobilnog menija klikom na link
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Scroll Reveal animacije
+        function revealElements() {
+            const reveals = document.querySelectorAll('.reveal');
+            const windowHeight = window.innerHeight;
+            reveals.forEach(el => {
+                const elementTop = el.getBoundingClientRect().top;
+                if (elementTop < windowHeight - 80) {
+                    el.classList.add('active');
+                }
+            });
+        }
+        window.addEventListener('scroll', revealElements);
+        window.addEventListener('load', revealElements);
+
+        // Prebacivanje tabova u Cenovniku
+        function switchPriceTab(tabId) {
+            document.querySelectorAll('.price-content').forEach(el => el.classList.add('hidden'));
+            document.getElementById('content-' + tabId).classList.remove('hidden');
+
+            document.querySelectorAll('.price-tab').forEach(btn => {
+                btn.classList.remove('bg-cocoa', 'text-ivory', 'shadow-sm');
+                btn.classList.add('bg-ivory', 'text-taupe', 'border', 'border-blushDark/60');
+            });
+
+            const activeBtn = document.getElementById('tab-' + tabId);
+            activeBtn.classList.remove('bg-ivory', 'text-taupe', 'border', 'border-blushDark/60');
+            activeBtn.classList.add('bg-cocoa', 'text-ivory', 'shadow-sm');
+        }
+
+        // Filter galerije radova
+        function filterGallery(category, btn) {
+            document.querySelectorAll('.gal-filter').forEach(b => {
+                b.classList.remove('bg-cocoa', 'text-ivory');
+                b.classList.add('bg-ivory', 'text-taupe', 'border', 'border-blushDark/60');
+            });
+            btn.classList.remove('bg-ivory', 'text-taupe', 'border', 'border-blushDark/60');
+            btn.classList.add('bg-cocoa', 'text-ivory');
+
+            const items = document.querySelectorAll('.gallery-item');
+            items.forEach(item => {
+                if (category === 'all' || item.getAttribute('data-category') === category) {
+                    item.classList.remove('hidden');
+                } else {
+                    item.classList.add('hidden');
+                }
+            });
+        }
+
+        // Lightbox za galeriju
+        function openLightbox(element) {
+            const img = element.querySelector('img');
+            const tag = element.querySelector('span').textContent;
+            const title = element.querySelector('p').textContent;
+
+            document.getElementById('lightbox-img').src = img.src;
+            document.getElementById('lightbox-tag').textContent = tag;
+            document.getElementById('lightbox-title').textContent = title;
+            document.getElementById('lightbox-modal').classList.remove('hidden');
+        }
+
+        function closeLightbox() {
+            document.getElementById('lightbox-modal').classList.add('hidden');
+        }
+
+        // Biranje usluge iz kartice i skrol do forme
+        function selectServiceAndScroll(serviceName) {
+            const select = document.getElementById('service-select');
+            for (let i = 0; i < select.options.length; i++) {
+                if (select.options[i].value === serviceName) {
+                    select.selectedIndex = i;
+                    break;
+                }
+            }
+            document.getElementById('zakazivanje').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Toast obaveštenje
+        function showToast(msg) {
+            const toast = document.getElementById('toast');
+            document.getElementById('toast-message').textContent = msg;
+            toast.classList.remove('hidden');
+            setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 4000);
+        }
+
+        // Slanje forme za zakazivanje
+        const bookingForm = document.getElementById('booking-form');
+        bookingForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const service = document.getElementById('service-select').value;
+            const name = document.getElementById('client-name').value;
+            const contact = document.getElementById('client-contact').value;
+            const date = document.getElementById('booking-date').value;
+            const time = document.getElementById('booking-time').value;
+
+            const summaryText = `Hvala ${name}! Zabeležili smo vaš zahtev za tretman "${service}" dana ${date} (${time}). Kontaktiraćemo vas putem ${contact} ili nam odmah pošaljite poruku na Instagramu.`;
+            
+            document.getElementById('confirmation-summary').textContent = summaryText;
+            bookingForm.classList.add('hidden');
+            document.getElementById('booking-confirmation').classList.remove('hidden');
+            showToast('Zahtev za termin je uspešno kreiran! 🤍');
+        });
+
+        function resetBookingForm() {
+            bookingForm.reset();
+            bookingForm.classList.remove('hidden');
+            document.getElementById('booking-confirmation').classList.add('hidden');
+        }
+
+        // Kopiranje poruke u clipboard i otvaranje Instagram profila @_lash.land
+        function copyAndOpenIG() {
+            const service = document.getElementById('service-select').value;
+            const name = document.getElementById('client-name').value || 'Klijentkinja';
+            const date = document.getElementById('booking-date').value;
+            const time = document.getElementById('booking-time').value;
+            const note = document.getElementById('booking-note').value;
+
+            const message = `Ćao Lash Land! 🤍 Želela bih da zakažem termin:\n• Usluga: ${service}\n• Datum: ${date} (${time})\n• Ime: ${name}${note ? '\n• Napomena: ' + note : ''}`;
+
+            // Kopiranje pomoću textarea + execCommand radi pune kompatibilnosti
+            const tempInput = document.createElement('textarea');
+            tempInput.value = message;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            try {
+                document.execCommand('copy');
+                showToast('Tekst poruke je kopiran! Nalepite ga u DM na @_lash.land 💌');
+            } catch (err) {
+                showToast('Otvaramo Instagram profil @_lash.land...');
+            }
+            document.body.removeChild(tempInput);
+
+            setTimeout(() => {
+                window.open('https://www.instagram.com/_lash.land/', '_blank', 'noopener,noreferrer');
+            }, 900);
+        }
+    </script>
+</body>
+</html>
